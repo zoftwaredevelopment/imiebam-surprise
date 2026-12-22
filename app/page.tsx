@@ -12,7 +12,7 @@ export default function Home() {
 
   const messages = [
     "I've been hoping you'd say YES! 💗",
-    "Come on, IMIEBAM! 🥺",
+    "Come on! 🥺",
     "Imagine how cute we'd be together!",
     "Don't leave me hanging! 😂",
     "The YES button is getting bigger...",
@@ -185,7 +185,7 @@ export default function Home() {
               💗
             </motion.div>
 
-            <h1>YAY! IMIEBAM!!</h1>
+            <h1>YAY!!</h1>
 
             <p className="celebration-message">
               You just made me the happiest person! ❤️
